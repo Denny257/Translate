@@ -1,1 +1,3 @@
 # Translate
+
+WAHAHAHA RENDY DISINI
